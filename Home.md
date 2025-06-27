@@ -39,8 +39,8 @@ Alle ontwerpen en kleuren vind je in het Figma-bestand van het project:
 ## ⚙️ installatie
 
 Volg deze stappen om het project lokaal op te zetten:
-
+`### `
 ### 1. Clone Repo
-```bash
+```basha
 git clone https://github.com/NB-ROC/B-B-CMS
 cd b-b-cms
