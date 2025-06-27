@@ -36,11 +36,29 @@ Alle ontwerpen en kleuren vind je in het Figma-bestand van het project:
 
 ---
 
-## ⚙️ installatie
+## ⚙️ installeer project
 
-Volg deze stappen om het project lokaal op te zetten:
-`### `
-### 1. Clone Repo
-```basha
+Volg deze stappen om het project lokaal op te zetten.
+
+### 🔧 1. Installatiestappen (eenmalig uitvoeren)
+
+```bash
+# Repository klonen
 git clone https://github.com/NB-ROC/B-B-CMS
 cd b-b-cms
+
+# PHP dependencies installeren
+composer install
+
+# JavaScript dependencies installeren
+npm install
+
+# Frontend assets compileren
+npm run dev
+
+# .env bestand aanmaken en applicatiesleutel genereren
+cp .env.example .env
+php artisan key:generate
+
+# Database migreren (optioneel)
+php artisan migrate
