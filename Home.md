@@ -21,14 +21,14 @@ Het **B-B-CMS** is een CMS Systeem voor B&B Eigenaars. Het systeem is gebouwd me
 
 ## 🧩 Design & Planning
 
-### 📌 #2 Trello Board – Projectplanning
+### 📌 #1 Trello Board – Projectplanning
 We gebruiken Trello voor het beheren van taken, feedback, bugs en voortgang. Meld je aan en krijg toegang via de link hieronder:
 
 🔗 [Trello Board – B-B Webapp](https://trello.com/invite/b/67bed5e42ac7ab07e9b48f4b/ATTI9a51315f64ae28f2589f3e29d4b4503b9162E10A/bb-webapp)
 
 ---
 
-### 🎨 #3 Figma Design – UI/UX Ontwerp
+### 🎨 #2 Figma Design – UI/UX Ontwerp
 Alle ontwerpen, wireframes en componenten vind je in het Figma-bestand van het project:
 
 🔗 [Figma Design – B-B Project](https://www.figma.com/design/t6GhLbKODHm7pf1fyoRAlS/B-B-Project?node-id=0-1&t=RcklxreAgmM1X6Hj-1)
