@@ -1,16 +1,16 @@
 # 📚 B-B-CMS Wiki
 
-Welkom bij het officiële documentatieoverzicht van het **B-B-CMS Project**. Hier vind je alles wat je nodig hebt om aan de slag te gaan met de installatie, ontwikkeling en samenwerking binnen dit Laravel-gebaseerde CMS-project.
+Welkom bij het overdrachts document van het **B-B-CMS Project**. Hier vind je alles wat je nodig hebt om aan de slag te gaan met de installatie, ontwikkeling en samenwerking binnen dit Laravel-gebaseerde CMS-project.
 
 ---
 
 ## 🚀 Projectoverzicht
 
-Het **B-B-CMS** is een CMS Systeem voor B&B Eigenaars. Het systeem is gebouwd met het Laravel framework en Blade template. Het doel is een schaalbare en gebruiksvriendelijke backend te bieden die eenvoudig uitbreidbaar is.
+Het **B-B-CMS** is een CMS Systeem voor B&B Eigenaars. Het systeem is gebouwd met het Laravel framework en Blade template. Het doel is een schaalbare en gebruiksvriendelijke backend te bieden.
 
 ---
 
-## 🛠️ Gebruikte Technologieën
+## 🛠️ Gebruikte Frameworks
 
 - **Laravel** – PHP-framework voor robuuste webapplicaties.
 - **Blade** – Templating engine van Laravel.
@@ -19,7 +19,7 @@ Het **B-B-CMS** is een CMS Systeem voor B&B Eigenaars. Het systeem is gebouwd me
 
 ---
 
-## 🧩 Design & Planning
+## 🧩 Planning & Design
 
 ### 📌 #1 Trello Board – Projectplanning
 We gebruiken Trello voor het beheren van taken, feedback, bugs en voortgang. Meld je aan en krijg toegang via de link hieronder:
@@ -29,7 +29,7 @@ We gebruiken Trello voor het beheren van taken, feedback, bugs en voortgang. Mel
 ---
 
 ### 🎨 #2 Figma Design – UI/UX Ontwerp
-Alle ontwerpen, wireframes en componenten vind je in het Figma-bestand van het project:
+Alle ontwerpen en kleuren vind je in het Figma-bestand van het project:
 
 🔗 [Figma Design – B-B Project](https://www.figma.com/design/t6GhLbKODHm7pf1fyoRAlS/B-B-Project?node-id=0-1&t=RcklxreAgmM1X6Hj-1)
 
@@ -42,5 +42,5 @@ Volg deze stappen om het project lokaal op te zetten:
 
 ### 1. Clone Repo
 ```bash
-git clone [repository-url]
+git clone https://github.com/NB-ROC/B-B-CMS
 cd b-b-cms
