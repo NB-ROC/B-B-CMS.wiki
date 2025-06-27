@@ -26,8 +26,6 @@ We gebruiken Trello voor het beheren van taken, feedback, bugs en voortgang. Mel
 
 🔗 [Trello Board – B-B Webapp](https://trello.com/invite/b/67bed5e42ac7ab07e9b48f4b/ATTI9a51315f64ae28f2589f3e29d4b4503b9162E10A/bb-webapp)
 
-> Zorg ervoor dat je toegang hebt met het juiste e-mailadres. Vraag eventueel toegang aan bij een teamlid.
-
 ---
 
 ### 🎨 #3 Figma Design – UI/UX Ontwerp
@@ -35,7 +33,6 @@ Alle ontwerpen, wireframes en componenten vind je in het Figma-bestand van het p
 
 🔗 [Figma Design – B-B Project](https://www.figma.com/design/t6GhLbKODHm7pf1fyoRAlS/B-B-Project?node-id=0-1&t=RcklxreAgmM1X6Hj-1)
 
-> Gebruik Figma om consistentie in het ontwerp te bewaren. Check ook de design tokens en componentenbibliotheek (indien aanwezig).
 
 ---
 
@@ -43,7 +40,7 @@ Alle ontwerpen, wireframes en componenten vind je in het Figma-bestand van het p
 
 Volg deze stappen om het project lokaal op te zetten:
 
-### 1. Repository klonen
+### 1. Clone Repo
 ```bash
 git clone [repository-url]
 cd b-b-cms
